@@ -167,7 +167,7 @@ jobs:
             xargs -0 ruby -e 'require "yaml"; ARGV.each { |path| abort("Empty YAML: #{path}") unless YAML.parse_file(path) }'
 
       - name: Validate GitHub Actions workflows
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2
 
       - name: ShellCheck repository scripts
         uses: ludeeus/action-shellcheck@00cae500b08a931fb5698e11e79bfbd38e612a38 # 2.0.0
